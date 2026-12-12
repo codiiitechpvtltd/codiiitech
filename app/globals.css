@@ -467,7 +467,7 @@ h1 em, h2 em { color: #789943; font-family: var(--serif); font-weight: 400; lett
   .about-page-grid { gap: 46px; }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 800px) {
   html { scroll-padding-top: 84px; }
   .section-wrap { width: calc(100% - 40px); }
   .section-block { padding-top: 82px; padding-bottom: 82px; }
@@ -482,12 +482,12 @@ h1 em, h2 em { color: #789943; font-family: var(--serif); font-weight: 400; lett
   .ticker { height: 30px; }
   .ticker-group span { font-size: 8px; }
   .hero { min-height: auto; padding-top: 62px; padding-bottom: 70px; grid-template-columns: 1fr; gap: 8px; }
-  .hero h1 { font-size: clamp(60px, 17vw, 83px); }
+  .hero h1 { font-size: clamp(42px, 13.5vw, 83px); }
   .hero-description { max-width: 440px; margin-top: 20px; font-size: 13px; }
   .hero-actions { gap: 19px; margin-top: 23px; }
   .button { min-height: 46px; padding: 0 17px; font-size: 10px; }
   .hero-proof { margin-top: 29px; }
-  .hero-art { min-height: 300px; margin: 8px -12px 0; }
+  .hero-art { min-height: 300px; margin: 8px -12px 0; overflow: hidden; }
   .hero-illustration { max-height: 285px; }
   .art-card-top { top: 10%; left: 0; }
   .art-card-bottom { right: -1%; bottom: 8%; }
@@ -558,7 +558,7 @@ h1 em, h2 em { color: #789943; font-family: var(--serif); font-weight: 400; lett
   .privacy-popover { right: 20px; bottom: 76px; width: calc(100% - 40px); }
 
   .page-hero { padding-top: 72px; padding-bottom: 48px; }
-  .page-hero h1 { font-size: clamp(57px, 15vw, 76px); }
+  .page-hero h1 { font-size: clamp(42px, 12.5vw, 76px); }
   .page-lead { margin-top: 20px; font-size: 12px; }
   .about-page-grid { padding-top: 0; padding-bottom: 72px; grid-template-columns: 1fr; gap: 33px; }
   .about-page-image img { height: 280px; }
@@ -604,6 +604,43 @@ h1 em, h2 em { color: #789943; font-family: var(--serif); font-weight: 400; lett
   .coming-page { min-height: 520px; }
   .coming-card { padding: 57px 23px; }
   .coming-card h1 { font-size: 49px; }
+}
+
+@media (max-width: 380px) {
+  .section-wrap { width: calc(100% - 32px); }
+  .header-inner { width: calc(100% - 32px); }
+  .brand { width: 128px; }
+  .section-block { padding-top: 60px; padding-bottom: 60px; }
+  .hero { padding-top: 44px; padding-bottom: 58px; }
+  .hero h1 { font-size: clamp(42px, 13.5vw, 51px); }
+  .hero-proof { gap: 23px; }
+  .hero-art { min-height: 250px; margin-right: -8px; margin-left: -8px; }
+  .hero-illustration { max-height: 235px; }
+  .art-card { gap: 8px; padding: 9px; }
+  .art-card-icon { width: 26px; height: 26px; }
+  .hero-scroll { bottom: 5px; font-size: 7px; }
+  .section-heading h2,
+  .about-copy h2,
+  .careers-strip h2,
+  .numbers-section h2,
+  .final-cta h2,
+  .contact-aside h2,
+  .no-vacancies h2,
+  .inner-cta h2,
+  .about-page-copy h2 { font-size: clamp(32px, 10.8vw, 40px); }
+  .page-hero { padding-top: 54px; }
+  .page-hero h1 { font-size: clamp(42px, 12.5vw, 48px); }
+  .service-row { grid-template-columns: 20px 36px minmax(0, 1fr) 30px; gap: 6px; }
+  .service-row-icon { width: 32px; height: 32px; }
+  .footer-main { column-gap: 12px; }
+  .footer-column > a,
+  .contact-aside > a { overflow-wrap: anywhere; }
+  .testimonial-footer { flex-wrap: wrap; }
+  .testimonial-controls { flex: 0 0 100%; justify-content: flex-end; }
+  .final-cta { padding-right: 19px; padding-left: 19px; }
+  .inner-cta { padding-right: 18px; padding-left: 18px; }
+  .subscription-card { padding-right: 18px; padding-left: 18px; }
+  .coming-card { padding-right: 18px; padding-left: 18px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
