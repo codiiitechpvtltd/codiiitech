@@ -33,4 +33,6 @@ The contact form continues to submit to its existing Google Forms endpoint. The 
 
 ## Deployment
 
-The root `netlify.toml` configures the Next.js build. Netlify's Next.js adapter handles static assets, server-rendered routes, and middleware automatically.
+The project is configured for a static export. Run `npm run build` and deploy the generated `out` directory. For Cloudflare Pages, use `npm run build` as the build command and `out` as the build output directory. Known service detail routes are generated at build time; unknown paths redirect to the homepage through `public/_redirects`.
+
+The root `netlify.toml` also configures the build command for Netlify.
