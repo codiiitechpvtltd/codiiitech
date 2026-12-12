@@ -1,0 +1,245 @@
+{
+  "generatedAt": "2026-12-12T13:34:00+05:30",
+  "generatedOnPlatform": "win32",
+  "projectType": "webapp",
+  "runtime": {
+    "kind": "node",
+    "executable": "node",
+    "expectedVersion": "v20.19.2"
+  },
+  "setup": [],
+  "assertions": [
+    {
+      "name": "next-production-build",
+      "kind": "process",
+      "command": "npm",
+      "args": [
+        "run",
+        "build"
+      ],
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 600
+    },
+    {
+      "name": "tests-pass",
+      "kind": "process",
+      "command": "npm",
+      "args": [
+        "run",
+        "test"
+      ],
+      "verificationMethod": "test-results",
+      "expected": "0",
+      "timeoutSeconds": 300
+    },
+    {
+      "name": "home-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "about-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/about",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "services-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/services",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "service-slug-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/services/software-development",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "contact-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/contact",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "career-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/career",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "privacy-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/privacy",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "portfolio-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/portfolio",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "subscription-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/subscription",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "projects-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/projects",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "no-access-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/no-access",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "coming-soon-route-serves",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/comming-soon",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    },
+    {
+      "name": "unknown-route-redirects-home",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "serve",
+        "--",
+        "--hostname",
+        "127.0.0.1"
+      ],
+      "url": "http://127.0.0.1:4302/not-a-real-page",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 150
+    }
+  ]
+}

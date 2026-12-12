@@ -1,27 +1,36 @@
 # CodiiTech
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.1.0.
+The website is built with Next.js App Router, React, and TypeScript.
 
-## Development server
+## Requirements
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Node.js 20.9.0 or later.
 
-## Code scaffolding
+## Development
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+```sh
+npm install
+npm run dev
+```
 
-## Build
+Open [http://localhost:4200](http://localhost:4200). `npm start` and `npm run watch` also start the Next.js development server.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Build and tests
 
-## Running unit tests
+```sh
+npm run build
+npm test
+npm run serve
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+`npm run serve` starts the production build locally after `npm run build`.
 
-## Running end-to-end tests
+## Routes
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+The app includes the home, about, services, contact, career, privacy, portfolio, projects, subscription, no-access, and coming-soon pages. Service slugs are rendered dynamically, and unknown paths redirect to the home page.
 
-## Further help
+The contact form continues to submit to its existing Google Forms endpoint. The projects page retains its subscription access check.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Deployment
+
+The root `netlify.toml` configures the Next.js build. Netlify's Next.js adapter handles static assets, server-rendered routes, and middleware automatically.

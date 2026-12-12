@@ -7,15 +7,17 @@
       "script": "start",
       "isBackground": true,
       "problemMatcher": {
-        "owner": "typescript",
-        "pattern": "$tsc",
+        "owner": "nextjs",
+        "pattern": {
+          "regexp": "^.*$"
+        },
         "background": {
           "activeOnStart": true,
           "beginsPattern": {
-            "regexp": "(.*?)"
+            "regexp": ".*next dev.*"
           },
           "endsPattern": {
-            "regexp": "bundle generation complete"
+            "regexp": ".*Ready in .*"
           }
         }
       }
@@ -23,20 +25,7 @@
     {
       "type": "npm",
       "script": "test",
-      "isBackground": true,
-      "problemMatcher": {
-        "owner": "typescript",
-        "pattern": "$tsc",
-        "background": {
-          "activeOnStart": true,
-          "beginsPattern": {
-            "regexp": "(.*?)"
-          },
-          "endsPattern": {
-            "regexp": "bundle generation complete"
-          }
-        }
-      }
+      "isBackground": false
     }
   ]
 }

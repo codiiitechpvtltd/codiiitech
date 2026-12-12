@@ -1,0 +1,605 @@
+{
+  "planHash": "28127c5200c9aa50d00cb59d529cb971fec54fad2f5df3ab7185cef091e9200e",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-12T10:12:52.3546894Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "next-production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E codiii-tech@0.0.0 build\r\n\u003E next build\r\n\r\n\u25B2 Next.js 16.5.1 (Turbopack)\r\n\u2713 Running next.config.ts took 3.7s\r\n\r\n  Creating an optimized production build ...\r\n\u2713 Compiled successfully in 17.5s\r\n  Running TypeScript ...\r\n  Finished TypeScript in 12.1s ...\r\n  Collecting page data using 7 workers ...\r\n  Generating static pages using 7 workers (0/13) ...\r\n  Generating static pages using 7 workers (3/13) \r\n  Generating static pages using 7 workers (6/13) \r\n  Generating static pages using 7 workers (9/13) \r\n\u2713 Generating static pages using 7 workers (13/13) in 2.3s\r\n  Finalizing page optimization ...\r\n\r\nRoute (app)\r\n\u250C \u25CB /\r\n\u251C \u25CB /_not-found\r\n\u251C \u25CB /about\r\n\u251C \u25CB /career\r\n\u251C \u25CB /comming-soon\r\n\u251C \u25CB /contact\r\n\u251C \u25CB /no-access\r\n\u251C \u25CB /portfolio\r\n\u251C \u25CB /privacy\r\n\u251C \u25CB /projects\r\n\u251C \u25CB /services\r\n\u251C \u0192 /services/[slug]\r\n\u2514 \u25CB /subscription\r\n\r\n\r\n\u25CB  (Static)   prerendered as static content\r\n\u0192  (Dynamic)  server-rendered on demand\r\n\r\n",
+        "durationMs": 54661
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E codiii-tech@0.0.0 test\r\n\u003E vitest run\r\n\r\n\u001B[33mThe CJS build of Vite\u0027s Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001B[39m\r\n\r\n\u001B[1m\u001B[7m\u001B[36m RUN \u001B[39m\u001B[27m\u001B[22m \u001B[36mv2.1.9 \u001B[39m\u001B[90mD:/CodiiiTechSolutionPvtLtd/company_frontend/CodiiiTech\u001B[39m\r\n\r\n \u001B[32m\u2713\u001B[39m lib/subscription.test.ts \u001B[2m(\u001B[22m\u001B[2m1 test\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 4\u001B[2mms\u001B[22m\u001B[39m\r\n \u001B[32m\u2713\u001B[39m lib/contact-form.test.ts \u001B[2m(\u001B[22m\u001B[2m1 test\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 36\u001B[2mms\u001B[22m\u001B[39m\r\n\r\n\u001B[2m Test Files \u001B[22m \u001B[1m\u001B[32m2 passed\u001B[39m\u001B[22m\u001B[90m (2)\u001B[39m\r\n\u001B[2m      Tests \u001B[22m \u001B[1m\u001B[32m2 passed\u001B[39m\u001B[22m\u001B[90m (2)\u001B[39m\r\n\u001B[2m   Start at \u001B[22m 15:42:05\r\n\u001B[2m   Duration \u001B[22m 1.89s\u001B[2m (transform 401ms, setup 0ms, collect 321ms, tests 41ms, environment 1ms, prepare 1.58s)\u001B[22m\r\n\r\n",
+        "durationMs": 6922,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 2,
+          "testsPassed": 2,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "home-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/hero-illustration.svg\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/images/webdevelopment.jpg\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/icon-web.svg\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/images/mobileapps2.jpg\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/icon-mobile.svg\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/images/productdesign1.webp\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/icon-design.svg\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/images/webdevelopment2.avif\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/images/ourTeam.jpeg\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/3zo8em85_mudh.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003ECodiiiTech \u2014 Digital products, thoughtfully built\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022CodiiiTech brings strategy, design and technology together to build digital products that move your business forward.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022home-page\u0022\u003E\u003Csection class=\u0022hero section-wrap\u0022 id=\u0022home\u0022\u003E\u003Cdiv class=\u0022hero-copy\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003E\u003Cspan class=\u0022eyebrow-mark\u0022\u003E\u003C/span\u003E Digital product studio \u00B7 Mumbai, India\u003C/p\u003E\u003Ch1\u003EMake your next\u003Cbr/\u003Ebig idea \u003Cem\u003Ereal.\u003C/em\u003E\u003C/h1\u003E\u003Cp class=\u0022hero-description\u0022\u003EWe bring strategy, design and technology together to build digital products that move your business forward.\u003C/p\u003E\u003Cdiv class=\u0022hero-actions\u0022\u003E\u003Ca class=\u0022button button-dark\u0022 href=\u0022/contact\u0022\u003EStart a conversation \u003Cspan aria-hi\n\u2026[truncated]",
+        "durationMs": 8737
+      },
+      {
+        "name": "about-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/images/ourTeam.jpeg\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EAbout us | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Meet CodiiiTech, a software studio building scalable, high-performance digital products.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/about\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page\u0022\u003E\u003Csection class=\u0022page-hero section-wrap\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003EAbout CodiiiTech\u003C/p\u003E\u003Ch1\u003EWe build what\u003Cbr/\u003Ecomes \u003Cem\u003Enext.\u003C/em\u003E\u003C/h1\u003E\u003Cp class=\u0022page-lead\u0022\u003EA modern software studio pairing clear thinking with considered design and dependable engineering.\u003C/p\u003E\u003C/section\u003E\u003Csection class=\u0022section-wrap about-page-grid\u0022\u003E\u003Cdiv class=\u0022about-page-image\u0022\u003E\u003Cimg src=\u0022/assets/images/ourTeam.jpeg\u0022 alt=\u0022The CodiiiTech team\u0022/\u003E\u003C/div\u003E\u003Cdiv class=\u0022about-page-copy\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003EA useful kind of technology partner\u003C/p\u003E\u003Ch2\u003EBig-picture thinking.\u003Cbr/\u003E\u003Cem\u003EHands-on making.\u003C/em\u003E\u003C/h2\u003E\u003Cp\u003E\u003Cstrong\u003ECodiiiTech\u003C/strong\u003E is a modern software studio focused on building scalable, high-performance digital platforms.\u003C/p\u003E\u003Cp\u003EOur team designs and develops enterprise-grade web applications, SaaS platforms and digital experiences. We bring product strategy, user-first design and secure engineering together so businesses can move forward with confidence.\u003C/p\u003E\u003Cdiv class=\u0022about-points\u0022\u003E\u003Cspan\u003EHigh-performance engineering\u003C/span\u003E\u003Cspan\u003EModern UI \u0026amp; UX design\u003C/span\u003E\u003Cspan\u003ECloud-ready architecture\u003C/spa\n\u2026[truncated]",
+        "durationMs": 2720
+      },
+      {
+        "name": "services-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EServices | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Explore CodiiiTech software development, web, mobile, cloud and product design services.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/services\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page\u0022\u003E\u003Csection class=\u0022page-hero section-wrap\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003EServices\u003C/p\u003E\u003Ch1\u003EThoughtful tech.\u003Cbr/\u003E\u003Cem\u003EUseful outcomes.\u003C/em\u003E\u003C/h1\u003E\u003Cp class=\u0022page-lead\u0022\u003EInnovative technology solutions designed to scale your business and accelerate digital transformation.\u003C/p\u003E\u003C/section\u003E\u003Csection class=\u0022section-wrap service-list\u0022\u003E\u003Carticle class=\u0022service-row\u0022\u003E\u003Cspan class=\u0022service-row-number\u0022\u003E0\u003C!-- --\u003E1\u003C/span\u003E\u003Cspan class=\u0022service-row-icon\u0022 aria-hidden=\u0022true\u0022\u003E\u2318\u003C/span\u003E\u003Cdiv class=\u0022service-row-copy\u0022\u003E\u003Ch2\u003ESoftware development\u003C/h2\u003E\u003Cp\u003EOur software development services cover web, cloud, and mobile applications.\u003C/p\u003E\u003C/div\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Explore Software development\u0022 class=\u0022round-arrow\u0022 type=\u0022button\u0022\u003E\u2197\u003C/button\u003E\u003C/article\u003E\u003Carticle class=\u0022service-row\u0022\u003E\u003Cspan class=\u0022service-row-number\u0022\u003E0\u003C!-- --\u003E2\u003C/span\u003E\u003Cspan class=\u0022service-row-icon\u0022 aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003Cdiv class=\u0022service-row-copy\u0022\u003E\u003Ch2\u003EWeb development\u003C/h2\u003E\u003Cp\u003EWeb application development services with highly skilled IT professionals to build scalable and modern solutions.\u003C/p\u003E\u003C/div\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Explore Web development\u0022 class=\u0022round-arrow\u0022 t\n\u2026[truncated]",
+        "durationMs": 2396
+      },
+      {
+        "name": "service-slug-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003ESoftware Development | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Learn more about CodiiiTech software development services.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/services/software-development\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page coming-page\u0022\u003E\u003Csection class=\u0022coming-card\u0022\u003E\u003Cspan aria-hidden=\u0022true\u0022 class=\u0022coming-symbol\u0022\u003E\u2733\u003C/span\u003E\u003Cp class=\u0022eyebrow\u0022\u003ECodiiiTech \u00B7 Coming soon\u003C/p\u003E\u003Ch1\u003ESoftware Development\u003Cbr/\u003E\u003Cem\u003Ecoming soon.\u003C/em\u003E\u003C/h1\u003E\u003Cp\u003EWe\u0026#x27;re crafting an extraordinary digital experience. Stay tuned for what\u0026#x27;s next.\u003C/p\u003E\u003Ca class=\u0022button button-dark\u0022 href=\u0022/\u0022\u003EBack to home \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/section\u003E\u003C/div\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/main\u003E\u003Cfooter class=\u0022site-footer\u0022\u003E\u003Cdiv class=\u0022footer-main\u0022\u003E\u003Cdiv class=\u0022footer-intro\u0022\u003E\u003Ca class=\u0022footer-brand\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cp\u003EWe turn ambitious ideas into useful, high-performing digital products.\u003C/p\u003E\u003Cspan class=\u0022footer-note\u0022\u003E\u003Cspan class=\u0022status-dot\u0022\u003E\u003C/span\u003E Building future-ready software\u003C/span\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-column\u0022\u003E\u003Ch2\u003EExplore\u003C/h2\u003E\u003Ca href=\u0022/about\u0022\u003EAbout us\u003C/a\u003E\u003Ca href=\u0022/services\u0022\u003EOur services\u003C/a\u003E\u003Ca href=\u0022/portfolio\u0022\u003EPortfolio\u003C/a\u003E\u003Ca href=\u0022/career\u0022\u003ECareers\u003C/a\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-column\u0022\u003E\u003Ch2\u003ESay hello\u003C/h2\u003E\u003Ca href=\u0022tel:\u002B917020215508\u0022\u003E\u002B91 70202 15508\u003C/a\u003E\u003Ca href=\u0022https://mail.google.com/mail/?view=cm\u0026amp;fs=1\u0026amp;to=codiiitechpvtltd@gmail.com\u0026amp;su=Inquiry\u0026amp;body=Hello Codiiitech Team\u0022\u003Ecodii\n\u2026[truncated]",
+        "durationMs": 4039
+      },
+      {
+        "name": "contact-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EContact | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Tell CodiiiTech about your project and start a conversation with our team.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/contact\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page contact-page\u0022\u003E\u003Csection class=\u0022page-hero section-wrap\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003EContact us\u003C/p\u003E\u003Ch1\u003ETell us what\u003Cbr/\u003Eyou\u0026#x27;re \u003Cem\u003Ethinking.\u003C/em\u003E\u003C/h1\u003E\u003Cp class=\u0022page-lead\u0022\u003EHave a project in mind? Let\u0026#x27;s build something meaningful together. Our team will respond within 24 hours.\u003C/p\u003E\u003C/section\u003E\u003Csection class=\u0022section-wrap contact-grid\u0022\u003E\u003Cdiv class=\u0022contact-aside\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003EStart a conversation\u003C/p\u003E\u003Ch2\u003EGood things start with a hello.\u003C/h2\u003E\u003Cp\u003EShare a little about your idea, your team or the challenge you\u0026#x27;re working through.\u003C/p\u003E\u003Ca href=\u0022mailto:codiiitechpvtltd@gmail.com\u0022\u003Ecodiiitechpvtltd@gmail.com \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003Ca href=\u0022tel:\u002B917020215508\u0022\u003E\u002B91 70202 15508 \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003Cspan\u003EMumbai, Maharashtra, India\u003C/span\u003E\u003Cdiv class=\u0022contact-decoration\u0022 aria-hidden=\u0022true\u0022\u003E\u2733\u003C/div\u003E\u003C/div\u003E\u003Cform class=\u0022contact-form\u0022\u003E\u003Cdiv class=\u0022form-row\u0022\u003E\u003Clabel\u003EName \u003Cinput autoComplete=\u0022name\u0022 placeholder=\u0022Your name\u0022 required=\u0022\u0022 name=\u0022name\u0022 value=\u0022\u0022/\u003E\u003C/label\u003E\u003Clabel\u003EEmail \u003Cinput autoComplete=\u0022email\u0022 placeholder=\u0022you@company.com\u0022 required=\u0022\u0022 type=\u0022email\u0022 name=\u0022email\u0022 value=\u0022\u0022/\u003E\u003C/label\u003E\u003C/div\u003E\u003Cdiv class=\u0022form-row\u0022\u003E\u003Cla\n\u2026[truncated]",
+        "durationMs": 2299
+      },
+      {
+        "name": "career-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003ECareers | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Explore career opportunities and connect with the CodiiiTech team.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/career\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page\u0022\u003E\u003Csection class=\u0022page-hero section-wrap\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003ECareers at CodiiiTech\u003C/p\u003E\u003Ch1\u003EBring your\u003Cbr/\u003E\u003Cem\u003Ecuriosity.\u003C/em\u003E\u003C/h1\u003E\u003Cp class=\u0022page-lead\u0022\u003EHelp us build modern digital solutions and shape the future of technology.\u003C/p\u003E\u003C/section\u003E\u003Csection class=\u0022section-wrap careers-content\u0022\u003E\u003Cdiv class=\u0022career-filters\u0022\u003E\u003Clabel\u003EDepartment\u003Cselect\u003E\u003Coption value=\u0022all\u0022 selected=\u0022\u0022\u003EAll departments\u003C/option\u003E\u003Coption value=\u0022frontend\u0022\u003EFrontend\u003C/option\u003E\u003Coption value=\u0022backend\u0022\u003EBackend\u003C/option\u003E\u003Coption value=\u0022design\u0022\u003EDesign\u003C/option\u003E\u003Coption value=\u0022devops\u0022\u003EDevOps\u003C/option\u003E\u003Coption value=\u0022qa\u0022\u003EQA\u003C/option\u003E\u003Coption value=\u0022pm\u0022\u003EProject management\u003C/option\u003E\u003C/select\u003E\u003C/label\u003E\u003Clabel\u003ELocation\u003Cselect\u003E\u003Coption value=\u0022all\u0022 selected=\u0022\u0022\u003EAll locations\u003C/option\u003E\u003Coption value=\u0022mumbai\u0022\u003EMumbai\u003C/option\u003E\u003Coption value=\u0022navi-mumbai\u0022\u003ENavi Mumbai\u003C/option\u003E\u003Coption value=\u0022remote\u0022\u003ERemote\u003C/option\u003E\u003C/select\u003E\u003C/label\u003E\u003C/div\u003E\u003Cdiv class=\u0022no-vacancies\u0022\u003E\u003Cspan class=\u0022vacancy-icon\u0022 aria-hidden=\u0022true\u0022\u003E\u2733\u003C/span\u003E\u003Cp class=\u0022eyebrow\u0022\u003ENo open roles right now\u003C/p\u003E\u003Ch2\u003EGood people are\u003Cbr/\u003Ealways welcome.\u003C/h2\u003E\u003Cp\u003EThank you for your interest in joining CodiiiTech. There are no current openings, but exciting opportunities\n\u2026[truncated]",
+        "durationMs": 2699
+      },
+      {
+        "name": "privacy-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EPrivacy policy | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Learn how CodiiiTech collects, uses and protects the information you share.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/privacy\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page privacy-page\u0022\u003E\u003Csection class=\u0022page-hero section-wrap\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003EThe important details\u003C/p\u003E\u003Ch1\u003EYour privacy\u003Cbr/\u003Eis \u003Cem\u003Eimportant.\u003C/em\u003E\u003C/h1\u003E\u003Cp class=\u0022page-lead\u0022\u003EHow we collect, use and protect the information you share with CodiiiTech.\u003C/p\u003E\u003C/section\u003E\u003Csection class=\u0022section-wrap policy-content\u0022\u003E\u003Cp class=\u0022policy-updated\u0022\u003ELast updated: December 2026\u003C/p\u003E\u003Carticle\u003E\u003Ch2\u003E1. Introduction\u003C/h2\u003E\u003Cp\u003EAt CodiiTech, we are committed to protecting your privacy and safeguarding your personal information. This Privacy Policy explains how we collect, use, disclose and protect your data when you interact with our website and services.\u003C/p\u003E\u003C/article\u003E\u003Carticle\u003E\u003Ch2\u003E2. Information we collect\u003C/h2\u003E\u003Cp\u003EPersonal identification information such as your name, email and phone number; business information submitted through contact forms; and technical data such as IP address, browser type and usage analytics.\u003C/p\u003E\u003C/article\u003E\u003Carticle\u003E\u003Ch2\u003E3. How we use your information\u003C/h2\u003E\u003Cp\u003EWe use your information to respond to enquiries, provide our services, improve website performance and user experience, and comply with legal and regulatory requirements.\u003C/p\u003E\u003C/a\n\u2026[truncated]",
+        "durationMs": 2583
+      },
+      {
+        "name": "portfolio-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/images/webdevelopment2.avif\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EPortfolio | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Selected digital product and software work from CodiiiTech.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/portfolio\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page\u0022\u003E\u003Csection class=\u0022page-hero section-wrap\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003ESelected work\u003C/p\u003E\u003Ch1\u003EGood ideas,\u003Cbr/\u003E\u003Cem\u003Emade real.\u003C/em\u003E\u003C/h1\u003E\u003Cp class=\u0022page-lead\u0022\u003EA look at the digital products and experiences we\u0026#x27;ve helped bring to life.\u003C/p\u003E\u003C/section\u003E\u003Csection class=\u0022section-wrap portfolio-content\u0022\u003E\u003Ca class=\u0022portfolio-card\u0022 href=\u0022/contact\u0022\u003E\u003Cdiv\u003E\u003Cimg src=\u0022/assets/images/webdevelopment2.avif\u0022 alt=\u0022Digital commerce project preview\u0022/\u003E\u003C/div\u003E\u003Cp class=\u0022eyebrow\u0022\u003EE-commerce \u00B7 Product engineering\u003C/p\u003E\u003Ch2\u003EShopify Plus App \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/h2\u003E\u003C/a\u003E\u003Cdiv class=\u0022portfolio-note\u0022\u003E\u003Cspan\u003EMore stories are on the way.\u003C/span\u003E\u003Cp\u003EWe\u0026#x27;re preparing a closer look at the products, teams and ideas behind our work.\u003C/p\u003E\u003C/div\u003E\u003C/section\u003E\u003C/div\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/main\u003E\u003Cfooter class=\u0022site-footer\u0022\u003E\u003Cdiv class=\u0022footer-main\u0022\u003E\u003Cdiv class=\u0022footer-intro\u0022\u003E\u003Ca class=\u0022footer-brand\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cp\u003EWe turn ambitious ideas into useful, high-performing digital products.\u003C/p\u003E\u003Cspan class=\u0022footer-note\u0022\u003E\u003Cspan class=\u0022status-dot\u0022\u003E\u003C/span\u003E Building future-re\n\u2026[truncated]",
+        "durationMs": 3448
+      },
+      {
+        "name": "subscription-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EPortfolio access | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Unlock access to CodiiiTech project showcases and case studies.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/subscription\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page subscription-page\u0022\u003E\u003Csection class=\u0022subscription-card\u0022\u003E\u003Cp class=\u0022eyebrow\u0022\u003EPremium access\u003C/p\u003E\u003Ch1\u003EGet closer to\u003Cbr/\u003E\u003Cem\u003Ethe work.\u003C/em\u003E\u003C/h1\u003E\u003Cp\u003ESubscribe to gain full access to our project showcase, case studies and premium work gallery.\u003C/p\u003E\u003Cdiv class=\u0022subscription-price\u0022\u003E\u003Cstrong\u003E\u20B9499\u003C/strong\u003E\u003Cspan\u003EOne-time access subscription\u003C/span\u003E\u003C/div\u003E\u003Cbutton class=\u0022button button-dark\u0022 type=\u0022button\u0022\u003EUnlock the portfolio \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/button\u003E\u003C/section\u003E\u003C/div\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/main\u003E\u003Cfooter class=\u0022site-footer\u0022\u003E\u003Cdiv class=\u0022footer-main\u0022\u003E\u003Cdiv class=\u0022footer-intro\u0022\u003E\u003Ca class=\u0022footer-brand\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cp\u003EWe turn ambitious ideas into useful, high-performing digital products.\u003C/p\u003E\u003Cspan class=\u0022footer-note\u0022\u003E\u003Cspan class=\u0022status-dot\u0022\u003E\u003C/span\u003E Building future-ready software\u003C/span\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-column\u0022\u003E\u003Ch2\u003EExplore\u003C/h2\u003E\u003Ca href=\u0022/about\u0022\u003EAbout us\u003C/a\u003E\u003Ca href=\u0022/services\u0022\u003EOur services\u003C/a\u003E\u003Ca href=\u0022/portfolio\u0022\u003EPortfolio\u003C/a\u003E\u003Ca href=\u0022/career\u0022\u003ECareers\u003C/a\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-column\u0022\u003E\u003Ch2\u003ESay hello\u003C/h2\u003E\u003Ca href=\u0022tel:\u002B917020215508\u0022\u003E\u002B91 70202 15508\u003C/a\u003E\u003Ca href=\u0022https://mail.goog\n\u2026[truncated]",
+        "durationMs": 3634
+      },
+      {
+        "name": "projects-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EProject access | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022CodiiiTech brings strategy, design and technology together to build digital products that move your business forward.\u0022/\u003E\u003Cmeta name=\u0022robots\u0022 content=\u0022noindex, nofollow\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/projects\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv aria-live=\u0022polite\u0022 class=\u0022route-loading\u0022\u003EChecking portfolio access\u2026\u003C/div\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/main\u003E\u003Cfooter class=\u0022site-footer\u0022\u003E\u003Cdiv class=\u0022footer-main\u0022\u003E\u003Cdiv class=\u0022footer-intro\u0022\u003E\u003Ca class=\u0022footer-brand\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cp\u003EWe turn ambitious ideas into useful, high-performing digital products.\u003C/p\u003E\u003Cspan class=\u0022footer-note\u0022\u003E\u003Cspan class=\u0022status-dot\u0022\u003E\u003C/span\u003E Building future-ready software\u003C/span\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-column\u0022\u003E\u003Ch2\u003EExplore\u003C/h2\u003E\u003Ca href=\u0022/about\u0022\u003EAbout us\u003C/a\u003E\u003Ca href=\u0022/services\u0022\u003EOur services\u003C/a\u003E\u003Ca href=\u0022/portfolio\u0022\u003EPortfolio\u003C/a\u003E\u003Ca href=\u0022/career\u0022\u003ECareers\u003C/a\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-column\u0022\u003E\u003Ch2\u003ESay hello\u003C/h2\u003E\u003Ca href=\u0022tel:\u002B917020215508\u0022\u003E\u002B91 70202 15508\u003C/a\u003E\u003Ca href=\u0022https://mail.google.com/mail/?view=cm\u0026amp;fs=1\u0026amp;to=codiiitechpvtltd@gmail.com\u0026amp;su=Inquiry\u0026amp;body=Hello Codiiitech Team\u0022\u003Ecodiiitechpvtltd@gmail.com\u003C/a\u003E\u003Cspan\u003EMumbai, Maharashtra, India\u003C/span\u003E\u003Ca href=\u0022/comming-soon\u0022\u003ELinkedIn \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/div\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-bottom\u0022\u003E\u003Cspan\u003E\u00A9 \u003C!-- --\u003E2026\u003C!-\n\u2026[truncated]",
+        "durationMs": 2593
+      },
+      {
+        "name": "no-access-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EAccess restricted | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022CodiiiTech brings strategy, design and technology together to build digital products that move your business forward.\u0022/\u003E\u003Cmeta name=\u0022robots\u0022 content=\u0022noindex, nofollow\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/no-access\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page access-page\u0022\u003E\u003Csection class=\u0022access-card\u0022\u003E\u003Cspan class=\u0022access-code\u0022\u003E403\u003C/span\u003E\u003Cp class=\u0022eyebrow\u0022\u003EProtected area\u003C/p\u003E\u003Ch1\u003EThis part is\u003Cbr/\u003E\u003Cem\u003Erestricted.\u003C/em\u003E\u003C/h1\u003E\u003Cp\u003EThis area requires special permissions. Please contact the team or return to the homepage.\u003C/p\u003E\u003Cdiv class=\u0022hero-actions\u0022\u003E\u003Ca class=\u0022button button-dark\u0022 href=\u0022/\u0022\u003EReturn home \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003Ca class=\u0022text-link\u0022 href=\u0022/contact\u0022\u003EContact us \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/div\u003E\u003C/section\u003E\u003C/div\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/main\u003E\u003Cfooter class=\u0022site-footer\u0022\u003E\u003Cdiv class=\u0022footer-main\u0022\u003E\u003Cdiv class=\u0022footer-intro\u0022\u003E\u003Ca class=\u0022footer-brand\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cp\u003EWe turn ambitious ideas into useful, high-performing digital products.\u003C/p\u003E\u003Cspan class=\u0022footer-note\u0022\u003E\u003Cspan class=\u0022status-dot\u0022\u003E\u003C/span\u003E Building future-ready software\u003C/span\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-column\u0022\u003E\u003Ch2\u003EExplore\u003C/h2\u003E\u003Ca href=\u0022/about\u0022\u003EAbout us\u003C/a\u003E\u003Ca href=\u0022/services\u0022\u003EOur services\u003C/a\u003E\u003Ca href=\u0022/portfolio\u0022\u003EPortfolio\u003C/a\u003E\u003Ca href=\u0022/career\u0022\u003ECareers\u003C/a\u003E\u003C/div\u003E\u003Cd\n\u2026[truncated]",
+        "durationMs": 3210
+      },
+      {
+        "name": "coming-soon-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\u0022 data-precedence=\u0022next\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2ckklqtd3belp.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0ohtxhge16b9o.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003EComing soon | CodiiiTech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022CodiiiTech brings strategy, design and technology together to build digital products that move your business forward.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/comming-soon\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cheader class=\u0022site-header\u0022\u003E\u003Cdiv class=\u0022header-inner\u0022\u003E\u003Ca class=\u0022brand\u0022 aria-label=\u0022CodiiiTech home\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cbutton aria-expanded=\u0022false\u0022 aria-label=\u0022Open navigation\u0022 class=\u0022menu-toggle\u0022 type=\u0022button\u0022\u003E\u003Cspan\u003E\u003C/span\u003E\u003Cspan\u003E\u003C/span\u003E\u003C/button\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022main-nav\u0022\u003E\u003Ca href=\u0022/#home\u0022\u003EHome\u003C/a\u003E\u003Ca href=\u0022/#about\u0022\u003EAbout\u003C/a\u003E\u003Ca href=\u0022/#services\u0022\u003EServices\u003C/a\u003E\u003Ca href=\u0022/#testimonials\u0022\u003ETestimonials\u003C/a\u003E\u003Ca href=\u0022/contact\u0022\u003EContact\u003C/a\u003E\u003Ca class=\u0022nav-cta\u0022 href=\u0022/contact\u0022\u003ELet\u0026#x27;s talk \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/nav\u003E\u003C/div\u003E\u003C/header\u003E\u003Cdiv aria-label=\u0022CodiiiTech services\u0022 class=\u0022ticker\u0022\u003E\u003Cdiv class=\u0022ticker-track\u0022\u003E\u003Cdiv aria-hidden=\u0022false\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022ticker-group\u0022\u003E\u003Cspan\u003EDigital products, built for what\u0026#x27;s next\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EWeb engineering\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003ECloud \u0026amp; mobile\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003Cspan\u003EProduct design\u003C/span\u003E\u003Ci\u003E\u003C/i\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003Cmain\u003E\u003Cdiv class=\u0022inner-page coming-page\u0022\u003E\u003Csection class=\u0022coming-card\u0022\u003E\u003Cspan aria-hidden=\u0022true\u0022 class=\u0022coming-symbol\u0022\u003E\u2733\u003C/span\u003E\u003Cp class=\u0022eyebrow\u0022\u003ECodiiiTech \u00B7 Coming soon\u003C/p\u003E\u003Ch1\u003ESomething big\u003Cbr/\u003E\u003Cem\u003Eis coming.\u003C/em\u003E\u003C/h1\u003E\u003Cp\u003EWe\u0026#x27;re crafting an extraordinary digital experience. Stay tuned for what\u0026#x27;s next.\u003C/p\u003E\u003Ca class=\u0022button button-dark\u0022 href=\u0022/\u0022\u003EBack to home \u003Cspan aria-hidden=\u0022true\u0022\u003E\u2197\u003C/span\u003E\u003C/a\u003E\u003C/section\u003E\u003C/div\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/main\u003E\u003Cfooter class=\u0022site-footer\u0022\u003E\u003Cdiv class=\u0022footer-main\u0022\u003E\u003Cdiv class=\u0022footer-intro\u0022\u003E\u003Ca class=\u0022footer-brand\u0022 href=\u0022/\u0022\u003E\u003Cimg src=\u0022/assets/CodiiiTech-Logo1.png\u0022 alt=\u0022CodiiiTech\u0022/\u003E\u003C/a\u003E\u003Cp\u003EWe turn ambitious ideas into useful, high-performing digital products.\u003C/p\u003E\u003Cspan class=\u0022footer-note\u0022\u003E\u003Cspan class=\u0022status-dot\u0022\u003E\u003C/span\u003E Building future-ready software\u003C/span\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-column\u0022\u003E\u003Ch2\u003EExplore\u003C/h2\u003E\u003Ca href=\u0022/about\u0022\u003EAbout us\u003C/a\u003E\u003Ca href=\u0022/services\u0022\u003EOur services\u003C/a\u003E\u003Ca href=\u0022/portfolio\u0022\u003EPortfolio\u003C/a\u003E\u003Ca href=\u0022/career\u0022\u003ECareers\u003C/a\u003E\u003C/div\u003E\u003Cdiv class=\u0022footer-column\u0022\u003E\u003Ch2\u003ESay hello\u003C/h2\u003E\u003Ca href=\u0022tel:\u002B917020215508\u0022\u003E\u002B91 70202 15508\u003C/a\u003E\u003Ca href=\u0022https://mail.google.com/mail/?view=cm\u0026amp\n\u2026[truncated]",
+        "durationMs": 2929
+      },
+      {
+        "name": "unknown-route-redirects-home",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 404\n\u003C!DOCTYPE html\u003E\u003Chtml id=\u0022__next_error__\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/2ds2ae3jkenzc.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/2kditb2q_1a8m.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0rv3z29efv-iz.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cmeta name=\u0022robots\u0022 content=\u0022noindex\u0022/\u003E\u003Ctitle\u003ECodiiiTech \u2014 Digital products, thoughtfully built\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022CodiiiTech brings strategy, design and technology together to build digital products that move your business forward.\u0022/\u003E\u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Cmeta property=\u0022og:url\u0022 content=\u0022https://codiiitech.in\u0022/\u003E\u003Cmeta property=\u0022og:site_name\u0022 content=\u0022CodiiiTech\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022CodiiiTech \u2014 Digital products, thoughtfully built\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Strategy, design and technology for what comes next.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/assets/CodiiiTech-Logo1.png\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/0cz1d0mv5g_q7.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cscript id=\u0022_R_\u0022\u003E(globalThis[\u0022TURBOPACK\u0022] || (globalThis[\u0022TURBOPACK\u0022] = [])).push({\u0022otherChunks\u0022:[\u0022static/chunks/3b2e2hlmp0878.js\u0022,\u0022static/chunks/2ds2ae3jkenzc.js\u0022,\u0022static/chunks/2kditb2q_1a8m.js\u0022,\u0022static/chunks/0rv3z29efv-iz.js\u0022],\u0022runtimeModuleIds\u0022:[94553]});\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/3b2e2hlmp0878.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript\u003E(self.__next_f=self.__next_f||[]).push([0])\u003C/script\u003E\u003Cscript\u003Eself.__next_f.push([1,\u00221:\\\u0022$Sreact.fragment\\\u0022\\n2:\\\u0022/_next/static/chunks/2ckklqtd3belp.js\\\u0022\\n3:I[27541,[\\\u0022$2\\\u0022],\\\u0022SiteShell\\\u0022]\\n4:I[39756,[\\\u0022$2\\\u0022],\\\u0022default\\\u0022]\\n5:I[37457,[\\\u0022$2\\\u0022],\\\u0022default\\\u0022]\\nb:I[97367,[\\\u0022$2\\\u0022],\\\u0022OutletBoundary\\\u0022]\\nc:\\\u0022$Sreact.suspense\\\u0022\\ne:\\\u0022ViewportBoundary\\\u0022\\nf:I[97367,[\\\u0022$2\\\u0022],\\\u0022$e\\\u0022]\\n11:\\\u0022MetadataBoundary\\\u0022\\n12:I[97367,[\\\u0022$2\\\u0022],\\\u0022$11\\\u0022]\\n14:I[68027,[\\\u0022$2\\\u0022],\\\u0022default\\\u0022,1]\\n:HL[\\\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\\\u0022,\\\u0022style\\\u0022]\\n8:X\\n9:[[\\\u0022children\\\u0022,{\\\u0022s\\\u0022:\\\u0022__PAGE__\\\u0022,\\\u0022h\\\u0022:512,\\\u0022d\\\u0022:{\\\u0022r\\\u0022:[\\\u0022$\\\u0022,\\\u0022$1\\\u0022,\\\u0022c\\\u0022,{\\\u0022children\\\u0022:[\\\u0022$La\\\u0022,null,[\\\u0022$\\\u0022,\\\u0022$Lb\\\u0022,null,{\\\u0022children\\\u0022:[\\\u0022$\\\u0022,\\\u0022$c\\\u0022,null,{\\\u0022name\\\u0022:\\\u0022Next.MetadataOutlet\\\u0022,\\\u0022children\\\u0022:\\\u0022$@d\\\u0022}]}]]}],\\\u0022p\\\u0022:false,\\\u0022v\\\u0022:null}}]]\\n7:[[\\\u0022children\\\u0022,{\\\u0022s\\\u0022:\\\u0022/_not-found\\\u0022,\\\u0022h\\\u0022:512,\\\u0022d\\\u0022:{\\\u0022r\\\u0022:[\\\u0022$\\\u0022,\\\u0022$1\\\u0022,\\\u0022c\\\u0022,{\\\u0022children\\\u0022:[null,[\\\u0022$\\\u0022,\\\u0022$L4\\\u0022,null,{\\\u0022parallelRouterKey\\\u0022:\\\u0022children\\\u0022,\\\u0022error\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022errorStyles\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022errorScripts\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022template\\\u0022:[\\\u0022$\\\u0022,\\\u0022$L5\\\u0022,null,{}],\\\u0022templateStyles\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022templateScripts\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022notFound\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022forbidden\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022unauthorized\\\u0022:\\\u0022$undefined\\\u0022}]]}],\\\u0022p\\\u0022:false,\\\u0022v\\\u0022:\\\u0022$8\\\u0022},\\\u0022c\\\u0022:\\\u0022$Q9\\\u0022}]]\\n\u0022])\u003C/script\u003E\u003Cscript\u003Eself.__next_f.push([1,\u00220:{\\\u0022P\\\u0022:null,\\\u0022c\\\u0022:[\\\u0022\\\u0022,\\\u0022_not-found\\\u0022],\\\u0022q\\\u0022:\\\u0022\\\u0022,\\\u0022i\\\u0022:false,\\\u0022t\\\u0022:{\\\u0022t\\\u0022:{\\\u0022s\\\u0022:\\\u0022\\\u0022,\\\u0022h\\\u0022:528,\\\u0022d\\\u0022:{\\\u0022r\\\u0022:[\\\u0022$\\\u0022,\\\u0022$1\\\u0022,\\\u0022c\\\u0022,{\\\u0022children\\\u0022:[[[\\\u0022$\\\u0022,\\\u0022link\\\u0022,\\\u00220\\\u0022,{\\\u0022rel\\\u0022:\\\u0022stylesheet\\\u0022,\\\u0022href\\\u0022:\\\u0022/_next/static/chunks/2ee4jcvmn-xdy.css\\\u0022,\\\u0022precedence\\\u0022:\\\u0022next\\\u0022,\\\u0022crossOrigin\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022nonce\\\u0022:\\\u0022$undefined\\\u0022}],[\\\u0022$\\\u0022,\\\u0022script\\\u0022,\\\u0022script-0\\\u0022,{\\\u0022src\\\u0022:\\\u0022/_next/static/chunks/2ckklqtd3belp.js\\\u0022,\\\u0022async\\\u0022:true,\\\u0022nonce\\\u0022:\\\u0022$undefined\\\u0022}]],[\\\u0022$\\\u0022,\\\u0022html\\\u0022,null,{\\\u0022lang\\\u0022:\\\u0022en\\\u0022,\\\u0022children\\\u0022:[\\\u0022$\\\u0022,\\\u0022body\\\u0022,null,{\\\u0022children\\\u0022:[\\\u0022$\\\u0022,\\\u0022$L3\\\u0022,null,{\\\u0022children\\\u0022:[\\\u0022$\\\u0022,\\\u0022$L4\\\u0022,null,{\\\u0022parallelRouterKey\\\u0022:\\\u0022children\\\u0022,\\\u0022error\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022errorStyles\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022errorScripts\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022template\\\u0022:[\\\u0022$\\\u0022,\\\u0022$L5\\\u0022,null,{}],\\\u0022templateStyles\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022templateScripts\\\u0022:\\\u0022$undefined\\\u0022,\\\u0022notFound\\\u0022:[\\\u0022$L6\\\u0022,[]],\\\n\u2026[truncated]",
+        "durationMs": 2513
+      }
+    ],
+    "executions": [
+      {
+        "source": "next-production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 13296,
+          "Completed": true,
+          "ProcessesObserved": 17,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "test"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 24016,
+          "Completed": true,
+          "ProcessesObserved": 19,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "home-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 18612,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "about-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 8576,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "services-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 8884,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "service-slug-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 4476,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "contact-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 17932,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "career-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 22748,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "privacy-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 17264,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "portfolio-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 7332,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "subscription-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 22616,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "projects-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 5536,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "no-access-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 17308,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "coming-soon-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 23840,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      },
+      {
+        "source": "unknown-route-redirects-home",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "serve",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\CodiiiTechSolutionPvtLtd\\company_frontend\\CodiiiTech",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 12296,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}

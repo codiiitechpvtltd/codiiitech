@@ -1,0 +1,163 @@
+{
+  "planHash": "7e3124a17e37dd7a521d6079630b7cd8dc951c6e1b6cafffb50b3279ae5656ce",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-12T07:20:02.9816382Z",
+  "retryCount": 2,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 129208,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E codiii-tech@0.0.0 build\r\n\u003E ng build\r\n\r\n\u001B[33m\u003E\u001B[39m Building...\r\n\u001B[32m\u221A\u001B[39m Building...\r\n\u001B[1mInitial chunk files\u001B[22m  \u001B[2m | \u001B[22m\u001B[1mNames\u001B[22m        \u001B[2m | \u001B[22m \u001B[1mRaw size\u001B[22m\u001B[2m | \u001B[22m\u001B[1mEstimated transfer size\u001B[22m\r\n\u001B[32mmain-YEFNIHKV.js\u001B[39m     \u001B[2m | \u001B[22m\u001B[2mmain\u001B[22m         \u001B[2m | \u001B[22m\u001B[36m375.34 kB\u001B[39m\u001B[2m | \u001B[22m               \u001B[36m91.81 kB\u001B[39m\r\n\u001B[32mpolyfills-FFHMD2TL.js\u001B[39m\u001B[2m | \u001B[22m\u001B[2mpolyfills\u001B[22m    \u001B[2m | \u001B[22m \u001B[36m34.52 kB\u001B[39m\u001B[2m | \u001B[22m               \u001B[36m11.28 kB\u001B[39m\r\n\u001B[32mstyles-R7WO2MMV.css\u001B[39m  \u001B[2m | \u001B[22m\u001B[2mstyles\u001B[22m       \u001B[2m | \u001B[22m\u001B[36m500 bytes\u001B[39m\u001B[2m | \u001B[22m              \u001B[36m500 bytes\u001B[39m\r\n\r\n\u001B[1m \u001B[22m                    \u001B[2m | \u001B[22m\u001B[1mInitial total\u001B[22m\u001B[2m | \u001B[22m\u001B[1m410.36 kB\u001B[22m\u001B[2m | \u001B[22m              \u001B[1m103.59 kB\u001B[22m\r\n\r\nApplication bundle generation complete. [25.454 seconds]\r\n\r\nOutput location: C:\\Users\\HP\\AppData\\Local\\Temp\\codii-angular-baseline-bcfb2015b51e4912b0b2939b0a028fde\\dist\\codiii-tech\r\n\r\n",
+        "durationMs": 33078
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 1,
+        "outputSample": "\r\n\u003E codiii-tech@0.0.0 test\r\n\u003E ng test --watch=false\r\n\r\n- Generating browser application bundles (phase: setup)...\r\n\u221A Browser application bundle generation complete.\r\n\u001B[1m\u001B[31m\r\n./src/app/core/guards/subscription.guard.spec.ts:4:83-100 - Error: export \u0027subscriptionGuard\u0027 (imported as \u0027subscriptionGuard\u0027) was not found in \u0027./subscription.guard\u0027 (possible exports: SubscriptionGuard)\r\n\r\n./src/app/core/services/notification.service.spec.ts:2:0-65 - Error: Module not found: Error: Can\u0027t resolve \u0027../../notification.service\u0027 in \u0027C:\\Users\\HP\\AppData\\Local\\Temp\\codii-angular-baseline-bcfb2015b51e4912b0b2939b0a028fde\\src\\app\\core\\services\u0027\r\n\r\nError: \u001B[96msrc/app/core/guards/subscription.guard.spec.ts\u001B[0m:\u001B[93m4\u001B[0m:\u001B[93m10\u001B[0m - \u001B[91merror\u001B[0m\u001B[90m TS2724: \u001B[0m\u0027\u0022./subscription.guard\u0022\u0027 has no exported member named \u0027subscriptionGuard\u0027. Did you mean \u0027SubscriptionGuard\u0027?\r\n\r\n\u001B[7m4\u001B[0m import { subscriptionGuard } from \u0027./subscription.guard\u0027;\r\n\u001B[7m \u001B[0m \u001B[91m         ~~~~~~~~~~~~~~~~~\u001B[0m\r\n\r\n  \u001B[96msrc/app/core/guards/subscription.guard.ts\u001B[0m:\u001B[93m6\u001B[0m:\u001B[93m14\u001B[0m\r\n    \u001B[7m6\u001B[0m export class SubscriptionGuard implements CanActivate {\r\n    \u001B[7m \u001B[0m \u001B[96m             ~~~~~~~~~~~~~~~~~\u001B[0m\r\n    \u0027SubscriptionGuard\u0027 is declared here.\r\n\r\n\r\nError: \u001B[96msrc/app/core/services/notification.service.spec.ts\u001B[0m:\u001B[93m3\u001B[0m:\u001B[93m37\u001B[0m - \u001B[91merror\u001B[0m\u001B[90m TS2307: \u001B[0mCannot find module \u0027../../notification.service\u0027 or its corresponding type declarations.\r\n\r\n\u001B[7m3\u001B[0m import { NotificationService } from \u0027../../notification.service\u0027;\r\n\u001B[7m \u001B[0m \u001B[91m                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~\u001B[0m\r\n\r\n\r\nError: \u001B[96msrc/app/core/services/payment.service.ts\u001B[0m:\u001B[93m6\u001B[0m:\u001B[93m3\u001B[0m - \u001B[91merror\u001B[0m\u001B[90m TS7030: \u001B[0mNot all code paths return a value.\r\n\r\n\u001B[7m6\u001B[0m   subscribe(plan:string){\r\n\u001B[7m \u001B[0m \u001B[91m  ~~~~~~~~~\u001B[0m\r\n\r\n\r\n\u001B[39m\u001B[22m\r\n\u001B[32m12 12 2026 12:49:36.234:INFO [karma-server]: \u001B[39mKarma v6.4.4 server started at http://localhost:9876/\r\n\u001B[32m12 12 2026 12:49:36.241:INFO [launcher]: \u001B[39mLaunching browsers Chrome with concurrency unlimited\r\n\u001B[91m12 12 2026 12:49:36.243:ERROR [karma-server]: \u001B[39mError: Found 1 load error\r\n    at Server.\u003Canonymous\u003E (C:\\Users\\HP\\AppData\\Local\\Temp\\codii-angular-baseline-bcfb2015b51e4912b0b2939b0a028fde\\node_modules\\karma\\lib\\server.js:243:26)\r\n    at Object.onceWrapper (node:events:638:28)\r\n    at Server.emit (node:events:536:35)\r\n    at emitListeningNT (node:net:1951:10)\r\n    at process.processTicksAndRejections (node:internal/process/task_queues:81:21)\r\n\u221A Browser application bundle generation complete.\r\n\u221A Browser application bundle generation complete.\r\n",
+        "durationMs": 27718,
+        "testResults": {
+          "testFramework": "jasmine",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      },
+      {
+        "name": "home-route-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\r\n\u003Chtml lang=\u0022en\u0022\u003E\r\n\u003Chead\u003E\n  \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\r\n  \u003Cmeta charset=\u0022utf-8\u0022\u003E\r\n\u003Ctitle\u003ECodiiiTech - IT Solutions Company\u003C/title\u003E\r\n\u003Cmeta name=\u0022description\u0022 content=\u0022CodiiiTech provides IT solutions, web development and IT services.\u0022/\u003E  \u003Cbase href=\u0022/\u0022\u003E\r\n  \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022\u003E\r\n  \u003C!-- \u003Cmeta name=\u0022google-site-verification\u0022 content=\u00223bxgSX_Ac2TgRsO9ROpHLdkZU_JyZ6lgi6YSnDy_6kc\u0022 /\u003E --\u003E\r\n  \u003Clink rel=\u0022canonical\u0022 href=\u0022https://codiiitech.in/\u0022\u003E\r\n  \u003Clink rel=\u0022icon\u0022 type=\u0022image/x-icon\u0022 href=\u0022favicon.ico\u0022\u003E\r\n  \u003Clink rel=\u0022stylesheet\u0022 href=\u0022https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css\u0022\u003E\r\n\u003Clink rel=\u0022stylesheet\u0022 href=\u0022styles.css\u0022\u003E\u003C/head\u003E\r\n\u003Cbody\u003E\r\n  \u003Capp-root\u003E\u003C/app-root\u003E\r\n\u003Cscript src=\u0022polyfills.js\u0022 type=\u0022module\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022main.js\u0022 type=\u0022module\u0022\u003E\u003C/script\u003E\u003C/body\u003E\r\n\r\n\r\n\u003C/html\u003E\r\n\n--- server output ---\n\r\n\u003E codiii-tech@0.0.0 start\r\n\u003E ng serve --host 127.0.0.1 --port 4301\r\n\r\n\u001B[33m\u003E\u001B[39m Building...\r\n\u001B[32m\u221A\u001B[39m Building...\r\n\u001B[1mInitial chunk files\u001B[22m\u001B[2m | \u001B[22m\u001B[1mNames\u001B[22m        \u001B[2m | \u001B[22m \u001B[1mRaw size\u001B[22m\r\n\u001B[32mmain.js\u001B[39m            \u001B[2m | \u001B[22m\u001B[2mmain\u001B[22m         \u001B[2m | \u001B[22m\u001B[36m162.23 kB\u001B[39m\u001B[2m | \u001B[22m\r\n\u001B[32mpolyfills.js\u001B[39m       \u001B[2m | \u001B[22m\u001B[2mpolyfills\u001B[22m    \u001B[2m | \u001B[22m \u001B[36m90.20 kB\u001B[39m\u001B[2m | \u001B[22m\r\n\u001B[32mstyles.css\u001B[39m         \u001B[2m | \u001B[22m\u001B[2mstyles\u001B[22m       \u001B[2m | \u001B[22m\u001B[36m756 bytes\u001B[39m\u001B[2m | \u001B[22m\r\n\r\n\u001B[1m \u001B[22m                  \u001B[2m | \u001B[22m\u001B[1mInitial total\u001B[22m\u001B[2m | \u001B[22m\u001B[1m253.19 kB\u001B[22m\r\n\r\nApplication bundle generation complete. [14.053 seconds]\r\n\r\nWatch mode enabled. Watching for file changes...\r\nNOTE: Raw file sizes do not reflect development server per-request transformations.\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m4301\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 24719
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\codii-angular-baseline-bcfb2015b51e4912b0b2939b0a028fde",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 17560,
+          "Completed": true,
+          "ProcessesObserved": 21,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\codii-angular-baseline-bcfb2015b51e4912b0b2939b0a028fde",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 11348,
+          "Completed": true,
+          "ProcessesObserved": 12,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "test",
+          "--",
+          "--watch=false"
+        ],
+        "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\codii-angular-baseline-bcfb2015b51e4912b0b2939b0a028fde",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 17384,
+          "Completed": true,
+          "ProcessesObserved": 11,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "home-route-serves",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "start",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "4301"
+        ],
+        "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\codii-angular-baseline-bcfb2015b51e4912b0b2939b0a028fde",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v20.19.2",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "10.8.2",
+        "cleanup": {
+          "RootProcessId": 4732,
+          "Completed": true,
+          "ProcessesObserved": 15,
+          "ProcessesTerminated": 7,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
