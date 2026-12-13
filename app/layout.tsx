@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   icons: {
-    icon: '/assets/CodiiiTech-Logo1.png',
+    icon: '/favicon.png',
   },
   openGraph: {
     type: 'website',
